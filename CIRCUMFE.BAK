@@ -1,0 +1,9 @@
+#include<stdio.h>
+#include<conio.h>
+void main() {
+int r=10;
+float b=3.14;
+c=2*b*r;
+scanf("%d %f",c);
+getch();
+}
